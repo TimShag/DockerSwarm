@@ -1,0 +1,1 @@
+{"virtualbox":{"/home/vagrant/services":{"guestpath":"/home/vagrant/services","hostpath":"/home/tim/DO7_Docker_Compose.ID_1219717-1/src/services","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"/home/tim/DO7_Docker_Compose.ID_1219717-1/src","disabled":false,"__vagrantfile":true}}}
